@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harivignesh P – Full-Stack Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="particles"></canvas>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">HV</div>
+    <ul class="nav-links">
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>Available for opportunities</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="line-1">Harivignesh</span>
+        <span class="line-2">P</span>
+      </h1>
+      <p class="hero-tagline">Full-Stack Developer &amp; <span id="typingText">UI/UX Designer</span></p>
+      <p class="hero-summary">
+        Aspiring Full-Stack Developer skilled in Java, HTML, CSS, JavaScript, and UI/UX Design.
+        Passionate about building user-friendly web applications and continuously learning new technologies.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label"><span>Arsenal</span></div>
+    <h2 class="section-title">Technical <em>Skills</em></h2>
+
+    <div class="stats-row reveal">
+      <div class="stat">
+        <span class="stat-num" data-target="3">0</span>
+        <span class="stat-label">Years Learning</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-target="1">0</span>
+        <span class="stat-label">Projects Built</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-target="7">0</span>
+        <span class="stat-label">Technologies</span>
+      </div>
+    </div>
+
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <span class="skill-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7.41 8.59L6 10l4 4-4 4 1.41 1.41L12.83 14l-5.42-5.41zm9.18 0L11.17 14l5.42 5.41L19 17l-4-4 4-4-1.41-1.41z"/>
+          </svg>
+        </span>
+        <div class="skill-category">Programming</div>
+        <div class="skill-name">Languages</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">🌐</span>
+        <div class="skill-category">Frontend</div>
+        <div class="skill-name">Web Technologies</div>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">React.js</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">🎨</span>
+        <div class="skill-category">Design</div>
+        <div class="skill-name">UI/UX Design</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Wireframing</span>
+          <span class="skill-tag">Prototyping</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">⚙️</span>
+        <div class="skill-category">Tools</div>
+        <div class="skill-name">Version Control</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="soft-section reveal">
+      <div class="section-label"><span>Soft Skills</span></div>
+      <div class="soft-skills-grid">
+        <div class="soft-pill"><span>🤝</span> Teamwork</div>
+        <div class="soft-pill"><span>⏱️</span> Time Management</div>
+        <div class="soft-pill"><span>🧩</span> Problem Solving</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label"><span>Work</span></div>
+    <h2 class="section-title">Featured <em>Projects</em></h2>
+
+    <div class="project-card reveal" id="projectCard">
+      <div class="project-meta">
+        <div class="project-number">01</div>
+        <div class="project-period">Feb 2026 – Mar 2026</div>
+      </div>
+      <h3 class="project-title">AI Pothole Detection &amp;<br>Mapping System</h3>
+      <p class="project-desc">
+        Engineered a robust full-stack solution with a Spring Boot REST API and a responsive React.js frontend
+        to stream, process, and log geospatial road hazard data efficiently. Integrated Gemini AI and
+        React-Leaflet to deliver real-time, geolocated pothole analysis, enabling automated severity
+        verification and live hazard mapping on a centralized dashboard.
+      </p>
+      <div class="project-tech">
+        <span class="tech-badge">Spring Boot</span>
+        <span class="tech-badge">React.js</span>
+        <span class="tech-badge">Gemini AI</span>
+        <span class="tech-badge">React-Leaflet</span>
+        <span class="tech-badge">REST API</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-label"><span>Academic</span></div>
+    <h2 class="section-title">My <em>Education</em></h2>
+
+    <div class="edu-card reveal">
+      <div class="edu-timeline-dot">
+        <div class="dot"></div>
+        <div class="timeline-line"></div>
+      </div>
+      <div class="edu-content">
+        <div class="edu-period">2024 – 2027 (Expected)</div>
+        <h3 class="edu-degree">
+          Bachelor of Computer Application (BCA)<br>
+          <em>Specialised in DevOps &amp; Automation</em>
+        </h3>
+        <p class="edu-institution">Rathinam Global Deemed to be University, Coimbatore, Tamil Nadu</p>
+        <div class="edu-cgpa">Current CGPA: <strong>7.13 / 10.0</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label"><span>Journey</span></div>
+    <h2 class="section-title">Professional <em>Experience</em></h2>
+
+    <div class="exp-card reveal">
+      <div class="exp-header">
+        <div>
+          <div class="exp-company">Forage</div>
+          <div class="exp-role">Cybersecurity Analyst Job Simulation</div>
+        </div>
+        <div class="exp-date">Dec 2024</div>
+      </div>
+      <p class="exp-desc">
+        Completed hands-on IAM and cybersecurity tasks, including strategy assessment and custom IAM
+        solution design. Gained practical experience in access management, platform integration, and
+        security best practices.
+      </p>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="section-label"><span>Milestones</span></div>
+    <h2 class="section-title">Achievements &amp; <em>Certifications</em></h2>
+
+    <div class="achievement-card reveal">
+      <div class="achievement-icon">🏆</div>
+      <div class="achievement-text">
+        <h3>Time Management Certification</h3>
+        <p>Infosys Springboard — January 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label contact-label"><span>Let's Connect</span></div>
+    <h2 class="section-title contact-title">Get In <em>Touch</em></h2>
+    <p class="contact-intro reveal">
+      Open to internships, collaborations, and full-time opportunities.
+      Let's build something extraordinary together.
+    </p>
+    <div class="contact-links reveal">
+      <a href="mailto:vigneshtvm190@gmail.com" class="contact-link">
+        <span aria-hidden="true" class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/>
+          </svg>
+        </span>
+        <strong>vigneshtvm190@gmail.com</strong>
+      </a>
+      <a href="tel:+918124571658" class="contact-link">
+        <span>📞</span><strong>+91 8124571658</strong>
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <span aria-hidden="true" class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM7.12 19H4.38V9h2.74v10zM5.75 7.73c-.88 0-1.6-.72-1.6-1.6s.72-1.6 1.6-1.6 1.6.72 1.6 1.6-.72 1.6-1.6 1.6zM19 19h-2.74v-5.34c0-1.27-.02-2.89-1.76-2.89-1.76 0-2.03 1.38-2.03 2.8V19H10.4V9h2.63v1.37h.04c.37-.7 1.27-1.44 2.62-1.44 2.8 0 3.32 1.85 3.32 4.25V19z"/>
+          </svg>
+        </span>
+        <strong>LinkedIn</strong>
+      </a>
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <span aria-hidden="true" class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 0.297C5.37 0.297 0 5.667 0 12.297C0 17.651 3.438 22.145 8.205 23.682C8.805 23.79 9.025 23.418 9.025 23.09C9.025 22.798 9.015 22.098 9.01 21.102C5.672 21.796 4.968 19.541 4.968 19.541C4.422 18.22 3.633 17.867 3.633 17.867C2.545 17.139 3.717 17.154 3.717 17.154C4.922 17.248 5.555 18.405 5.555 18.405C6.635 20.186 8.366 19.694 9.052 19.401C9.16 18.628 9.472 18.086 9.823 17.78C7.166 17.473 4.344 16.411 4.344 11.634C4.344 10.312 4.81 9.234 5.586 8.391C5.456 8.081 5.049 6.835 5.702 5.19C5.702 5.19 6.718 4.859 8.995 6.42C9.955 6.177 10.98 6.058 12.005 6.054C13.03 6.058 14.055 6.177 15.015 6.42C17.292 4.859 18.308 5.19 18.308 5.19C18.961 6.835 18.554 8.081 18.424 8.391C19.2 9.234 19.666 10.312 19.666 11.634C19.666 16.423 16.836 17.469 14.17 17.774C14.605 18.164 15.005 18.97 15.005 20.108C15.005 21.73 14.99 22.96 14.99 23.09C14.99 23.42 15.205 23.796 15.815 23.68C20.582 22.142 24 17.65 24 12.297C24 5.667 18.63 0.297 12 0.297Z"/>
+          </svg>
+        </span>
+        <strong>GitHub</strong>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Harivignesh P.</div>
+    <p>© 2026 · Crafted with passion &amp; code</p>
+    <p class="footer-tag">BCA · DevOps &amp; Automation</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
